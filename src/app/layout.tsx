@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import { Bricolage_Grotesque, Inter, JetBrains_Mono } from "next/font/google";
 import { siteConfig } from "@/config/site";
 import { SmoothScroll } from "@/components/providers/smooth-scroll";
@@ -67,17 +66,6 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${inter.variable} ${bricolage.variable} ${mono.variable}`}>
-      <head>
-        <script
-          data-cfasync="false"
-          src="https://afders.org/1/dc7a6a60b572e4c68f0ad3d9b37f1545"
-        />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7446210778534700"
-          crossOrigin="anonymous"
-        />
-      </head>
       <body className="bg-wash min-h-dvh bg-canvas text-ink antialiased">
         <SmoothScroll />
         <CursorSpotlight />
@@ -86,15 +74,6 @@ export default function RootLayout({
         <main id="main" className="scroll-mt-20">
           <div id="top" className="absolute -top-20" />
           {children}
-          <section aria-label="Advertisement" className="container-site mx-auto px-5 py-8 sm:px-8 lg:px-10">
-            <Script
-              src="https://bicea.org/21/193b5edae5c328a15f3782ff9d6bf7ef"
-              async
-              data-cfasync="false"
-              strategy="afterInteractive"
-            />
-            <div id="container-193b5edae5c328a15f3782ff9d6bf7ef" className="w-full" />
-          </section>
         </main>
         <SiteFooter />
       </body>
